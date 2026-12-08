@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumaon Trip Plan · Dehradun → Kainchi Dham, Golu Devta & Mukteshwar · Dec 2026</title>
+<style>
+  :root{
+    --bg:#0f1b14;--panel:#16271c;--panel2:#1d3327;--ink:#eaf2ec;--muted:#9fb6a8;
+    --accent:#e0b35c;--accent2:#6fae86;--line:#2b4435;--warn:#e08a5c;--link:#8fd0ff;
+    --chip:#24402f;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(160deg,#0c160f,#11231a 60%,#0f1b14);color:var(--ink);line-height:1.58;font-size:16px}
+  header.hero{padding:34px 20px 26px;text-align:center;border-bottom:1px solid var(--line);
+    background:radial-gradient(900px 300px at 50% -40%,rgba(224,179,92,.14),transparent)}
+  header.hero .kicker{color:var(--accent);letter-spacing:3px;text-transform:uppercase;font-size:12px;margin-bottom:8px}
+  header.hero h1{margin:0 0 6px;font-size:28px;font-weight:700}
+  header.hero p{margin:4px auto;max-width:720px;color:var(--muted);font-size:15px}
+  .wrap{max-width:900px;margin:0 auto;padding:18px 16px 60px}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:10px;padding:14px 16px;margin:18px 0;font-size:14.5px;color:var(--ink)}
+  .note.warn{border-left-color:var(--warn)}
+  .note b{color:var(--accent)}
+  .quicknav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 6px}
+  .quicknav a{background:var(--chip);color:var(--ink);text-decoration:none;padding:7px 12px;border-radius:20px;
+    font-size:13px;border:1px solid var(--line)}
+  .quicknav a:hover{background:var(--panel2);border-color:var(--accent2)}
+  .acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden;background:var(--panel)}
+  .acc>button{width:100%;text-align:left;background:transparent;color:var(--ink);border:0;padding:16px 18px;
+    font-size:17px;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .acc>button:hover{background:var(--panel2)}
+  .acc>button .ico{color:var(--accent);font-size:20px;transition:transform .2s;flex:0 0 auto}
+  .acc.open>button .ico{transform:rotate(45deg)}
+  .acc .body{padding:0 18px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+  .acc.open .body{padding:4px 18px 20px;max-height:40000px}
+  .acc .tag{font-size:11px;font-weight:600;color:var(--bg);background:var(--accent2);padding:2px 9px;border-radius:12px;margin-left:8px}
+  h3{color:var(--accent);margin:20px 0 8px;font-size:16px;border-bottom:1px dashed var(--line);padding-bottom:5px}
+  h4{color:var(--accent2);margin:16px 0 6px;font-size:15px}
+  a{color:var(--link)}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:5px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--panel2);color:var(--accent)}
+  tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+  .card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--panel2)}
+  .card h4{margin-top:0}
+  .card .meta{font-size:13px;color:var(--muted);margin:4px 0}
+  .card .meta b{color:var(--ink)}
+  .pill{display:inline-block;font-size:11px;background:var(--chip);border:1px solid var(--line);
+    padding:2px 8px;border-radius:12px;margin:2px 4px 2px 0;color:var(--muted)}
+  .pill.z1{border-color:var(--accent);color:var(--accent)}
+  .pill.z2{border-color:var(--accent2);color:var(--accent2)}
+  .btns a{display:inline-block;background:var(--chip);border:1px solid var(--line);color:var(--link);
+    text-decoration:none;padding:5px 10px;border-radius:8px;font-size:12.5px;margin:4px 6px 2px 0}
+  .btns a:hover{border-color:var(--accent2)}
+  .timeline{list-style:none;padding-left:0;margin:10px 0}
+  .timeline li{border-left:2px solid var(--line);padding:4px 0 12px 16px;margin-left:6px;position:relative}
+  .timeline li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;
+    border-radius:50%;background:var(--accent)}
+  .timeline li b{color:var(--accent2)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr}header.hero h1{font-size:22px}body{font-size:15px}}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:6px 0 2px}
+  .check{list-style:none;padding-left:0}
+  .check li{padding-left:26px;position:relative;margin:7px 0}
+  .check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent2);font-weight:700}
+  .ask{list-style:none;padding-left:0}
+  .ask li{padding-left:24px;position:relative;margin:7px 0}
+  .ask li::before{content:"?";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 16px;border-top:1px solid var(--line)}
+  .small{font-size:12.5px;color:var(--muted)}
+  .controls{text-align:center;margin:10px 0 0}
+  .controls button{background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:8px;
+    padding:6px 12px;font-size:12.5px;cursor:pointer;margin:0 4px}
+  .controls button:hover{border-color:var(--accent2)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">Relaxed 3–4 Day Family Trip · 3 travellers</div>
+  <h1>Dehradun → Kainchi Dham · Golu Devta · Mukteshwar</h1>
+  <p>Depart 14 Dec night · Kainchi Dham darshan 15 Dec · return open on 17 <em>or</em> 18 Dec. Nainital skipped entirely. Nature, scenic views and a spiritual visit over crowds — nothing locked to fixed timings or pre-booked hotels.</p>
+  <div class="legend">
+    <span><span class="pill z1">Zone 1</span> Kainchi Dham / Bhowali belt</span>
+    <span><span class="pill z2">Zone 2</span> Mukteshwar / Satoli belt</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="note warn">
+    <b>How to use this plan.</b> This is built to stay flexible. Treat every time as a <em>window</em>, not an appointment. Weather, fog, road work and travel fatigue can reshuffle any day — the itinerary options below are designed so you can swap the order without breaking anything. Phone numbers and rates were gathered in early December 2026; <b>always re-confirm rates and road access by phone on the day</b>, since hill-season pricing and conditions change fast.
+  </div>
+
+  <div class="quicknav">
+    <a href="#itin">Itineraries</a>
+    <a href="#stay">Where to Stay</a>
+    <a href="#kainchi">Kainchi Dham</a>
+    <a href="#golu">Golu Devta</a>
+    <a href="#attr">Scenic Spots</a>
+    <a href="#transport">Transport</a>
+    <a href="#traffic">Timing & Traffic</a>
+    <a href="#cost">Costs</a>
+    <a href="#checklist">Checklists</a>
+    <a href="#weather">December Advice</a>
+  </div>
+  <div class="controls">
+    <button onclick="openAll()">Expand all</button>
+    <button onclick="closeAll()">Collapse all</button>
+  </div>
+
+  <!-- ===================== ITINERARIES ===================== -->
+  <div class="acc" id="itin">
+    <button onclick="tog(this)"><span>🗺️ Itinerary Options <span class="tag">flexible</span></span><span class="ico">+</span></button>
+    <div class="body">
+      <p class="small">The fixed anchors are only two: <b>leave Dehradun on the night of 14 Dec</b>, and <b>do Kainchi Dham on 15 Dec</b>. Everything else below is interchangeable. Pick a "home base" idea (A, B or C), and keep the return day (17 or 18) open until you see how you feel.</p>
+
+      <h3>The overnight train leg (14→15 Dec)</h3>
+      <p>Dehradun → Kathgodam has a direct overnight option. The classic is the <b>Nainital Express (15014)</b>, dep Dehradun late night, arriving Kathgodam early morning — ideal for your "arrive 15 Dec morning" plan. Confirm the exact train, timing and class on IRCTC when you book, as timetables shift seasonally.</p>
+      <div class="note">On arrival at Kathgodam (~early morning), you pick up your local cab (see <a href="#transport">Transport</a>). Kathgodam → Kainchi Dham is ~38 km / 1.5 hrs via Bhowali. That lands you at the ashram comfortably inside the quiet morning window.</div>
+
+      <h3>Option A — Kainchi-side base both nights <span class="pill z1">Zone 1</span></h3>
+      <p><b>Best if:</b> you want the spiritual visit to be the centre of gravity and prefer minimal repacking. Mukteshwar becomes a relaxed day-drive.</p>
+      <ul class="timeline">
+        <li><b>Day 1 (15 Dec):</b> Arrive Kathgodam ~6–7 AM → drive to Kainchi Dham → <b>early darshan before the day fills</b> → check into a Kainchi/Bhowali-belt stay → rest → afternoon: <b>Golu Devta (Ghorakhal)</b>, ~20 min away → quiet evening.</li>
+        <li><b>Day 2 (16 Dec):</b> Day-trip toward <b>Mukteshwar</b> (~45 km) — one viewpoint + one village, lunch, back to base. Or a lazy Bhimtal/Sattal lake morning instead.</li>
+        <li><b>Day 3 (17 Dec):</b> Optional second, calmer Kainchi darshan at dawn → drive to Kathgodam → return. <em>Or</em> stay the extra night and return 18 Dec.</li>
+      </ul>
+
+      <h3>Option B — One night each: Kainchi then Mukteshwar <span class="pill z1">Z1</span> <span class="pill z2">Z2</span></h3>
+      <p><b>Best if:</b> you want both the ashram calm <em>and</em> a proper Himalayan-view night. This is the most "complete" version and the one most people enjoy most.</p>
+      <ul class="timeline">
+        <li><b>Day 1 (15 Dec):</b> Kathgodam → Kainchi Dham early darshan → Golu Devta en route up → check into Kainchi/Bhowali stay → evening at leisure.</li>
+        <li><b>Day 2 (16 Dec):</b> Unhurried morning → drive up to <b>Mukteshwar / Satoli belt</b> (~1.5 hr) → check into a forest cottage or mountain-view homestay → sunset viewpoint walk (&lt;2 km).</li>
+        <li><b>Day 3 (17 Dec):</b> Clear-morning Himalaya view (Nanda Devi / Panchachuli if sky is kind) → one easy village/forest walk → drive Mukteshwar → Kathgodam (2.5–3 hr) → return. <em>Or</em> keep this as a slow day and return 18 Dec.</li>
+      </ul>
+
+      <h3>Option C — Mukteshwar-weighted, Kainchi as the gateway <span class="pill z2">Zone 2</span></h3>
+      <p><b>Best if:</b> nature and seclusion are the priority and the temple is "on the way up." You spend both nights high in the Mukteshwar/Satoli forests.</p>
+      <ul class="timeline">
+        <li><b>Day 1 (15 Dec):</b> Kathgodam → Kainchi Dham early darshan → continue up to Mukteshwar/Satoli base (via Bhowali, Golu Devta optional en route) → settle in.</li>
+        <li><b>Day 2 (16 Dec):</b> Slow forest/orchard day — Satoli, Sitla or Peora; one viewpoint, one walk, long lunch.</li>
+        <li><b>Day 3 (17/18 Dec):</b> Descend via Bhimtal/Sattal for a lakeside morning → Kathgodam → return.</li>
+      </ul>
+
+      <div class="note"><b>Swap logic (keep this in mind on the road):</b> Golu Devta, Bhimtal and Sattal all sit on or near the Kathgodam–Bhowali–Mukteshwar corridor, so any of them can be slotted into a drive day without a detour penalty. If a morning is foggy, flip it: do the indoor/temple thing first and save the viewpoint for when the sky clears (often by 10–11 AM in December).</div>
+    </div>
+  </div>
+
+  <!-- ===================== ACCOMMODATION ===================== -->
+  <div class="acc" id="stay">
+    <button onclick="tog(this)"><span>🏡 Where to Stay — options, not bookings</span><span class="ico">+</span></button>
+    <div class="body">
+      <p class="small">Per your plan, these are <b>candidates to call 2–3 hours before arrival</b>, not advance reservations. They span three tiers — comfortable &amp; reliable, mountain-view, and secluded forest — across both zones. Rates are indicative (off-season December is usually softer than the quoted ranges); confirm by phone. Use the <a href="#checklist">pre-arrival call checklist</a> for every one of them. Phone numbers are the properties' own listed contacts.</p>
+
+      <h3>Zone 1 — Kainchi Dham / Bhowali belt <span class="pill z1">near the ashram</span></h3>
+
+      <div class="card">
+        <h4>Kainchi Divine Retreat <span class="pill z1">walkable to ashram</span></h4>
+        <div class="meta"><b>Where:</b> Niglat Malla, Bhowali–Almora Road, near Kainchi Dham, Nainital 263132</div>
+        <div class="meta"><b>Vibe:</b> Walking distance to the ashram but set back from the immediate temple bustle — a good balance of access and calm.</div>
+        <div class="meta"><b>Indicative:</b> ₹3,000–4,500 / deluxe room</div>
+        <div class="meta"><b>Phone:</b> +91 82737 39958</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Kainchi+Divine+Retreat+Niglat+Malla+Kainchi+Dham" target="_blank">📍 Map</a>
+          <a href="https://wildcherryhotels.com/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Casa Mount <span class="pill z1">mountain + river view</span></h4>
+        <div class="meta"><b>Where:</b> NH 109, Kainchi, Bhowali Range, Uttarakhand 263132</div>
+        <div class="meta"><b>Vibe:</b> Conventional, reliable mountain hotel close to the ashram; 12 rooms, many opening to mountain/river views. Good "comfortable &amp; reliable" pick.</div>
+        <div class="meta"><b>Indicative:</b> ₹5,500–7,500 (deluxe→luxury; confirm Dec rate)</div>
+        <div class="meta"><b>Phone:</b> +91 80573 26541</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Casa+Mount+Hotel+Kainchi+Bhowali" target="_blank">📍 Map</a>
+          <a href="https://casamounthotel.com/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Ensober Kainchi Dham <span class="pill z1">upper-end comfort</span></h4>
+        <div class="meta"><b>Where:</b> Nainital–Almora Road, Kainchi Dham, Kosya Kutauli, Niglat Talla, Bhowali Range 263132</div>
+        <div class="meta"><b>Vibe:</b> The most polished stay right by the ashram — if a warm, heated, hassle-free night matters more than price.</div>
+        <div class="meta"><b>Indicative:</b> ₹9,000–10,000 (rooms) / up to ₹17,000 (suite)</div>
+        <div class="meta"><b>Phone:</b> +91 83686 43151</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Ensober+Kainchi+Dham" target="_blank">📍 Map</a>
+          <a href="https://ensoberhotels.com/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Village homestays around Niglat (lesser-known) <span class="pill z1">quiet / local</span></h4>
+        <div class="meta">A cluster of small family homestays sits in Niglat Talla/Malla, 40 m–1.5 km from the ashram road, with valley and Shipra-river views and parking. These are the quiet, non-commercial option — expect simple rooms, home food and a caretaker you deal with directly. Examples reported independently: <b>Chandra Homestay</b> (~1.1 km, balcony sunrise view), <b>Green Nook Homestay</b> (Niglat Malla, ~3 km, 40 m off the road, parking), and others listed on homestay directories. Verify heating and hot water carefully — village homestays vary most on this.</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=homestay+Niglat+Talla+Kainchi+Dham" target="_blank">📍 Area map</a>
+          <a href="https://homestaysofindia.com/?p=22323" target="_blank">🌐 Directory (Green Nook)</a>
+        </div>
+        <div class="meta small">Note: these directory pages often don't publish a direct number — call the directory or use the booking form, or ask your cab driver, who will usually know the Niglat homestay owners.</div>
+      </div>
+
+      <h3>Zone 2 — Mukteshwar / Satoli / Peora belt <span class="pill z2">forest & big views</span></h3>
+
+      <div class="card">
+        <h4>Cottage Ananda, Mukteshwar <span class="pill z2">forest + Himalaya view</span></h4>
+        <div class="meta"><b>Where:</b> Mukteshwar, Nainital district (near Chaukhuta/Dhari side)</div>
+        <div class="meta"><b>Vibe:</b> Well-regarded cottage property with dense forest cover and Himalayan-range views; has a restaurant, so vegetarian meals are easy. Comfortable without being a big hotel.</div>
+        <div class="meta"><b>Phone:</b> +91 99996 37766 · +91 98182 15789</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Cottage+Ananda+Mukteshwar" target="_blank">📍 Map</a>
+          <a href="https://cottageananda.com/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Nature Home by Saanjh Stays, Mukteshwar <span class="pill z2">homestay / value</span></h4>
+        <div class="meta"><b>Where:</b> Mukteshwar, Nainital district</div>
+        <div class="meta"><b>Vibe:</b> Simple, peaceful homestay with Himalayan + valley views and fresh homemade meals on order — a strong "quiet and comfortable, not luxury" choice for three adults.</div>
+        <div class="meta"><b>Indicative:</b> from ~₹3,500 / night</div>
+        <div class="meta"><b>Phone / WhatsApp:</b> +91 98375 72342 · <b>Email:</b> info@saanjhstays.com</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Nature+Home+Saanjh+Stays+Mukteshwar" target="_blank">📍 Map</a>
+          <a href="https://saanjhstays.com/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Five Hill Cottage, Bhateliya (Mukteshwar) <span class="pill z2">pine forest / secluded</span></h4>
+        <div class="meta"><b>Where:</b> Near Hanuman Mandir, Leti Bunga, Bhateliya, Mukteshwar 263132</div>
+        <div class="meta"><b>Vibe:</b> Cozy cottage set among pine trees with panoramic mountain views — the "secluded forest cottage" brief. Quieter location, so check the last-mile road after any snowfall.</div>
+        <div class="meta"><b>Phone:</b> +91 93509 35932 · <b>Email:</b> fivehillcottage@gmail.com</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Five+Hill+Cottage+Bhateliya+Mukteshwar" target="_blank">📍 Map</a>
+          <a href="https://fivehillcottage.in/" target="_blank">🌐 Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Sundar Da's Homestay, Satkhol (near Peora) <span class="pill z2">very local / forest walks</span></h4>
+        <div class="meta"><b>Where:</b> Sathkhol village, post Peora, Mukteshwar–Almora Road</div>
+        <div class="meta"><b>Vibe:</b> The genuinely lesser-known, village-run option — forest pagdandis (trails) toward Sitla with Nanda Devi / Panchachuli views. Host speaks Hindi &amp; Kumaoni. Rustic; manage expectations on amenities but unbeatable for quiet.</div>
+        <div class="meta"><b>Phone:</b> +91 84492 55192</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Satkhol+village+Peora+Mukteshwar" target="_blank">📍 Area map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Stone Heritage, Mukteshwar <span class="pill z2">stone cottages / heritage</span></h4>
+        <div class="meta"><b>Where:</b> Mukteshwar (29.4347° N, 79.6447° E)</div>
+        <div class="meta"><b>Vibe:</b> Handcrafted stone cottages with cedar-panelled rooms, forest and sunrise views; a notch more "designed." Good if you want character plus reliable comfort.</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=29.4346873,79.6447246(Stone+Heritage+Mukteshwar)" target="_blank">📍 Map</a>
+          <a href="https://thestoneheritage.in/mukteshwar-valley-resort/" target="_blank">🌐 Website</a>
+        </div>
+        <div class="meta small">Call the number listed on their website to confirm the December rate and a single-night stay.</div>
+      </div>
+
+      <div class="card">
+        <h4>Also worth a call (independently-run, forest/orchard) <span class="pill z2">lesser-known</span></h4>
+        <div class="meta">If the above are full, this belt has several small orchard/forest homestays that aren't on the big OTAs: <b>Mer Homestays</b> and the <b>Dak Bungalow</b> at Peora (oak forest + fruit orchards), <b>Sitla Estate</b> (orchard house, Seetla), and various Satoli/Satkhol cottages. Your Mukteshwar cab driver usually knows which have rooms on the day — a reliable last-mile fallback.</div>
+        <div class="btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=homestay+Peora+Satoli+Mukteshwar" target="_blank">📍 Area map</a>
+        </div>
+      </div>
+
+      <div class="note warn"><b>On "not based on paid reviews":</b> none of the above is ranked by star-ratings. They're grouped by what they actually are — proximity, seclusion, view, and amenity level — so you can match the property to the night you want. The single most decision-relevant fact in December isn't reviews; it's <b>heating + hot water + last-mile road</b>. Lead your phone call with those three.</div>
+
+      <h3>Staying inside the ashram</h3>
+      <p>Kainchi Dham <b>does have limited rooms</b>, but they are primarily for devotees, are basic, and require <b>prior permission</b> — typically a written request to the ashram manager, arranged in advance, with stays usually capped at a few days. It is <b>not</b> a walk-up option and not something to rely on for a fixed-date family trip. Simple vegetarian meals are served in a communal dining area. Treat an ashram stay as a "bonus if it works out," with a Zone-1 homestay as your real plan. (See <a href="#kainchi">Kainchi Dham</a> for etiquette.)</p>
+    </div>
+  </div>
+
+  <!-- ===================== KAINCHI DHAM ===================== -->
+  <div class="acc" id="kainchi">
+    <button onclick="tog(this)"><span>🕉️ Kainchi Dham — the spiritual anchor</span><span class="ico">+</span></button>
+    <div class="body">
+      <p>Kainchi Dham is the Hanuman temple and ashram of <b>Neem Karoli Baba</b>, on the Nainital–Almora road — about <b>9 km from Bhowali</b> and <b>~37–38 km from Kathgodam</b>. Its annual Foundation Day (Pratishtha Diwas) is <b>15 June</b>, which is the one date to avoid — the June <em>mela</em> draws tens of thousands and triggers heavy restrictions. <b>Your December timing is ideal:</b> quiet mornings, easy darshan, clear mountain air, no mela crowds.</p>
+
+      <h3>Darshan timings (December)</h3>
+      <ul>
+        <li>Opens around <b>7:00 AM</b> in winter; general darshan through the day to roughly <b>6:00–7:00 PM</b> (sources vary; confirm locally on the day).</li>
+        <li><b>No entry fee, no advance booking</b> needed for darshan.</li>
+        <li>Tuesdays carry special significance (kirtan); not a December-specific concern for you, but expect a few more visitors if your 16th falls on one.</li>
+      </ul>
+
+      <h3>Crowds, traffic & parking (your dates vs. the June mela)</h3>
+      <div class="note"><b>Key point:</b> the "no private vehicles, shuttle-only" rule you may have read about is a <b>June-mela measure</b> (roughly 13–16 June 2026) and is also imposed around the <b>New Year rush (31 Dec–1 Jan)</b>. <b>Mid-December (14–18) falls in neither window</b>, so in normal weather you can expect to drive up to the ashram area and park near it. Still, parking is limited and fills early.</div>
+      <ul>
+        <li><b>Arrive before ~8:30 AM</b> to get parking easily and have a calm darshan. After about 8:30, roadside parking tightens and the approach slows.</li>
+        <li>If an unusually busy weekend or a special day coincides, local police occasionally run shuttles from Bhowali/Bhimtal at short notice — so keep the early-morning habit regardless.</li>
+        <li>The approach is a narrow hill road; your local driver will know the day's parking situation better than any website.</li>
+      </ul>
+
+      <h3>Visitor guidelines & etiquette</h3>
+      <ul>
+        <li><b>Photography is prohibited</b> inside the temple/ashram sanctum. Keep phones on silent.</li>
+        <li>Dress modestly; speak softly, especially during aarti/satsang.</li>
+        <li>You'll walk barefoot in the shrine zone — wear easy slip-off shoes with grip for the cold stone.</li>
+        <li>Simple vegetarian prasad/meals are served; the premises are famously spotless — keep them so.</li>
+        <li>Carry a little cash; keep a light layer for the cold riverside morning air.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== GOLU DEVTA ===================== -->
+  <div class="acc" id="golu">
+    <button onclick="tog(this)"><span>🔔 Golu Devta Temple, Ghorakhal — the Bell Temple</span><span class="ico">+</span></button>
+    <div class="body">
+      <p>Golu Devta is the revered <b>God of Justice</b> of the Kumaon region, regarded as an incarnation of Shiva. The Ghorakhal temple near Bhowali is his most famous seat alongside Chitai (Almora). It sits on a hilltop with a fine view over the Bhimtal valley.</p>
+
+      <h3>Why it's special — the bells & the letters</h3>
+      <ul>
+        <li>Devotees who have a grievance or a wish write a <b>petition/letter to Golu Devta</b> — he is appealed to as a judge. When a wish is granted, they return and <b>tie a bell</b> in thanks.</li>
+        <li>The result is a hillside temple draped in <b>thousands upon thousands of brass bells</b> of every size — hence "Ghanti Mandir," the Bell Temple. It's a genuinely moving, photogenic sight (outdoor areas; be discreet).</li>
+      </ul>
+
+      <h3>Practicalities</h3>
+      <ul>
+        <li><b>Location:</b> Ghorakhal, near Bhowali — ~15 km from Nainital, and a short, easy hop (~20–30 min) from the Kainchi Dham / Bhowali belt. It slots naturally into Day 1 afternoon or any drive day.</li>
+        <li><b>Timings:</b> roughly <b>6:00 AM–8:00 PM</b>, no entry fee.</li>
+        <li><b>Effort:</b> a short walk/steps up to the temple from the road — well under your 2 km limit, gentle, suitable for all three of you.</li>
+      </ul>
+
+      <h3>Nearby, if you want to add one thing</h3>
+      <ul>
+        <li><b>Shyamkhet Tea Garden</b> (near Bhowali) — a small, pretty tea estate on the Bhowali–Mukteshwar road; a 10–15 min photo/walk stop.</li>
+        <li><b>Sainik School Ghorakhal</b> campus area &amp; viewpoints — scenic drive-through.</li>
+        <li><b>Bhowali fruit/market belt</b> — good for apples, local produce and a chai stop.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== ATTRACTIONS ===================== -->
+  <div class="acc" id="attr">
+    <button onclick="tog(this)"><span>🌲 Scenic & Lesser-Known Spots (gentle walks only)</span><span class="ico">+</span></button>
+    <div class="body">
+      <p class="small">All kept to easy terrain and roughly ≤2 km of walking. No strenuous hikes. Grouped by area so you can pick one or two per day.</p>
+
+      <h3>Mukteshwar belt <span class="pill z2">big Himalaya views</span></h3>
+      <ul>
+        <li><b>Chauli ki Jali</b> — overhanging rock cliffs by Mukteshwar Dham with a sweeping valley view. Short, mostly level approach from the parking/temple; a gentle stroll. Go on a clear morning for Nanda Devi.</li>
+        <li><b>Mukteshwar Dham (350-yr Shiva temple)</b> — atop the town's highest point; short climb, big reward. Quiet and spiritual.</li>
+        <li><b>Sitla / Satkhol</b> — pine-forest ridge with viewpoints; a well-known <b>~2 km forest walk</b> from Mukteshwar market, lovely at sunset. Some paths rough but easy gradient. Small NGO craft shops (Kilmora/Avani).</li>
+        <li><b>Peora village</b> — a quiet orchard-and-oak hamlet ~20–25 km down from Mukteshwar; a drive-in, then flat village/forest lanes to wander. Very relaxed, almost no tourists.</li>
+        <li><b>Satoli / Sathkhol</b> — serene 6,000-ft hamlets, forest and bird life; short village walks, no climbing needed.</li>
+      </ul>
+
+      <h3>Bhimtal <span class="pill z1">calm lake</span></h3>
+      <ul>
+        <li><b>Bhimtal Lake</b> — larger and far calmer than Nainital's, with a small island (Aquarium) reachable by a short boat ride. Flat lakeside walking; ideal easy morning. ~20 km from Kainchi Dham, ~22 km from Nainital.</li>
+        <li><b>Karkotaka (Karkotak) Hill</b> — a quiet viewpoint, ~1 km easy walk from Bhimtal area, best in the morning. Birds-eye view of the lake.</li>
+      </ul>
+
+      <h3>Sattal <span class="pill z1">seven lakes / forest</span></h3>
+      <ul>
+        <li><b>Sattal ("seven lakes")</b> — a cluster of interconnected freshwater lakes amid pine forest at ~1,370 m; one of India's cleaner freshwater biomes and a <b>birdwatcher's paradise</b>. Flat, shaded, unspoiled walking. Much quieter than the main hill stations.</li>
+        <li><b>Naukuchiatal ("nine-cornered lake")</b> — nearby, serene, good for a slow boat ride and a calm picnic. Flat lakeside.</li>
+      </ul>
+
+      <div class="note">For your relaxed-pace brief, a good rhythm is <b>one viewpoint + one lake or village per day</b>, with a long lunch in between. Don't try to chain Bhimtal, Sattal <em>and</em> Mukteshwar in a single day — the roads are slow and the point is to not rush.</div>
+    </div>
+  </div>
+
+  <!-- ===================== TRANSPORT ===================== -->
+  <div class="acc" id="transport">
+    <button onclick="tog(this)"><span>🚗 Transport from Kathgodam/Haldwani</span><span class="ico">+</span></button>
+    <div class="body">
+      <h3>Distances & drive times from Kathgodam</h3>
+      <table>
+        <tr><th>Route</th><th>Distance</th><th>Time (normal)</th></tr>
+        <tr><td>Kathgodam → Kainchi Dham (via Bhowali)</td><td>~37–38 km</td><td>1.5 hr</td></tr>
+        <tr><td>Haldwani → Kainchi Dham</td><td>~40–44 km</td><td>1.5–2 hr</td></tr>
+        <tr><td>Bhimtal → Kainchi Dham</td><td>~20 km</td><td>~45 min</td></tr>
+        <tr><td>Kathgodam → Mukteshwar</td><td>~65–72 km</td><td>2.5–3 hr</td></tr>
+        <tr><td>Kainchi Dham → Mukteshwar</td><td>~45 km</td><td>1.5–2 hr</td></tr>
+      </table>
+
+      <h3>The real decision: point-to-point hires vs. one retained cab</h3>
+      <div class="grid2">
+        <div class="card">
+          <h4>Option 1 — Point-to-point taxis</h4>
+          <div class="meta">Book each leg separately (Kathgodam→Kainchi, then a local car for Mukteshwar, etc.).</div>
+          <ul>
+            <li><b>Pro:</b> you only pay for legs you use; good if the plan is uncertain.</li>
+            <li><b>Con:</b> no car on standby for spontaneous viewpoint stops; you re-negotiate and re-wait each time; <b>hard to arrange in villages</b> and after dark.</li>
+            <li><b>Indicative:</b> Kathgodam→Kainchi ~₹1,200–1,700; Haldwani→Kainchi ~₹1,700–2,000; Kathgodam→Mukteshwar higher.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Option 2 — Retain one cab for the whole trip ✅</h4>
+          <div class="meta">One driver + car from Kathgodam arrival to Kathgodam departure.</div>
+          <ul>
+            <li><b>Pro:</b> car always on hand for stops, flexible re-routing when weather shifts, same trusted driver who knows roads, homestays and parking. <b>Best fit for your flexible, no-fixed-booking plan.</b></li>
+            <li><b>Pro:</b> solves your last-mile and after-dark problem — the driver can also help you find a room on arrival.</li>
+            <li><b>Con:</b> you pay for idle days too.</li>
+            <li><b>Indicative:</b> a sedan retained locally often runs ~₹3,000–4,500/day (incl. ~250–300 km) + driver night allowance; SUVs more. Negotiate a <b>3–4 day package</b> up front.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note"><b>Recommendation for this trip:</b> retain one cab (Option 2). With three adults, luggage, hill roads, a village-homestay plan and deliberate flexibility, a standing car is worth the modest premium. A <b>sedan</b> (Dzire/Etios class) is fine for three; take an <b>SUV</b> only if there's been fresh snow toward Mukteshwar. Ask the driver for a fixed 3–4 day quote and confirm whether toll/parking/night-halt are included.</div>
+
+      <h3>Finding a driver</h3>
+      <ul>
+        <li>Pre-arranged local operators (Kathgodam/Nainital taxi services), or the prepaid taxi stand at Kathgodam station on arrival.</li>
+        <li>Aggregators (MakeMyTrip, CabBazar) list fixed-fare point-to-point rates if you prefer to lock a price online — useful as a <b>price benchmark</b> even if you then negotiate a retained-cab package locally.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== TRAFFIC TIMING ===================== -->
+  <div class="acc" id="traffic">
+    <button onclick="tog(this)"><span>⏱️ Timing the Kainchi Dham visit (the 8:30 / 4:30 windows)</span><span class="ico">+</span></button>
+    <div class="body">
+      <p>Two windows keep you ahead of the crowd and the parking crunch at the ashram:</p>
+      <div class="grid2">
+        <div class="card">
+          <h4>🌄 Early morning — arrive <b>before ~8:30 AM</b></h4>
+          <div class="meta">Parking is open, the approach road is clear, darshan is calm, and the riverside air is at its stillest. After ~8:30 the roadside parking tightens and the drive up slows.</div>
+        </div>
+        <div class="card">
+          <h4>🌇 Evening — arrive <b>after ~4:30 PM</b></h4>
+          <div class="meta">The mid-day flow thins out, the light over the valley is beautiful, and you get an unhurried second darshan. Just leave enough margin to be off the hill road before full dark/fog.</div>
+        </div>
+      </div>
+
+      <h3>How this plays out from each base</h3>
+      <table>
+        <tr><th>Staying at…</th><th>To hit the 8:30 AM window, leave by…</th><th>Notes</th></tr>
+        <tr><td><b>Kathgodam (arrival morning, 15 Dec)</b></td><td>~6:45–7:00 AM</td><td>~1.5 hr drive; your train arrival already lands you here early — go more or less straight up.</td></tr>
+        <tr><td><b>Kainchi / Bhowali belt</b></td><td>~8:00–8:15 AM</td><td>You're 10–25 min away — the easiest base for a dawn darshan. A pre-7:30 walk-over is possible from the closest homestays.</td></tr>
+        <tr><td><b>Bhimtal</b></td><td>~7:30–7:45 AM</td><td>~45 min via Bhowali.</td></tr>
+        <tr><td><b>Mukteshwar / Satoli</b></td><td>~6:30–6:45 AM</td><td>~1.5–2 hr down; only worth it for a specific dawn plan — otherwise do Kainchi on the way up (Day 1) and skip the backtrack.</td></tr>
+      </table>
+      <div class="note warn"><b>December fog caveat:</b> early starts can meet patchy fog on the Bhowali–Kainchi stretch and in the Haldwani plains. If visibility is poor at dawn, delay 30–60 min — it usually lifts — rather than crawling through it. This is exactly why a local driver + the "window not appointment" mindset matters.</div>
+    </div>
+  </div>
+
+  <!-- ===================== COSTS ===================== -->
+  <div class="acc" id="cost">
+    <button onclick="tog(this)"><span>💰 Cost Components (compare, don't cap)</span><span class="ico">+</span></button>
+    <div class="body">
+      <p class="small">No fixed budget — these are the levers. Mix and match to see your own total. All figures indicative for 3 adults, December 2026; confirm on the day.</p>
+      <table>
+        <tr><th>Component</th><th>Indicative range</th><th>Lever / note</th></tr>
+        <tr><td>Train Dehradun ⇄ Kathgodam (×3, round trip)</td><td>₹1,500–6,000 total depending on class (Sleeper → 3AC/2AC)</td><td>Book early for AC berths; fares fixed.</td></tr>
+        <tr><td>Local cab — retained (3–4 days, sedan)</td><td>₹9,000–18,000 total</td><td>Biggest variable; SUV ~30–50% more. Package deal beats per-leg.</td></tr>
+        <tr><td>Local cab — point-to-point (alt.)</td><td>₹4,000–8,000 total</td><td>Cheaper only if you move little; loses flexibility.</td></tr>
+        <tr><td>Stay — Zone 1 homestay</td><td>₹1,500–4,500 / room / night</td><td>Village homestays lowest; book a second room or a 3-bed.</td></tr>
+        <tr><td>Stay — Zone 1 hotel (Casa Mount / Ensober)</td><td>₹5,500–10,000 / night</td><td>For a heated, reliable night.</td></tr>
+        <tr><td>Stay — Zone 2 cottage/homestay</td><td>₹3,000–8,000 / night</td><td>Forest cottages mid; heritage higher.</td></tr>
+        <tr><td>Meals (veg, 3 people)</td><td>₹1,200–2,500 / day</td><td>Homestay home-food cheapest &amp; warmest; see food notes.</td></tr>
+        <tr><td>Boating / small entries (Bhimtal, Sattal)</td><td>₹200–800 total</td><td>Minor.</td></tr>
+        <tr><td>Fuel/toll/parking/driver night-halt</td><td>Often folded into retained-cab package</td><td>Confirm what's included to avoid surprises.</td></tr>
+      </table>
+      <div class="note"><b>Quick mental model:</b> for 3 adults, 3 nights, the two swing factors are <b>cab (retained vs. per-leg)</b> and <b>stay tier</b>. A comfortable mid version (retained sedan + mix of homestay and one nicer hotel) typically lands in a very reasonable total; going village-homestay throughout trims it further; one luxury night adds the most per night.</div>
+    </div>
+  </div>
+
+  <!-- ===================== CHECKLISTS ===================== -->
+  <div class="acc" id="checklist">
+    <button onclick="tog(this)"><span>📞 Pre-Arrival Call Checklist & Packing</span><span class="ico">+</span></button>
+    <div class="body">
+      <p>Your plan is to <b>phone a property 2–3 hours before arrival</b> rather than pre-book. That works well off-season here — but only if you ask the right things. Run this on every call:</p>
+      <h3>Ask the property (in roughly this order)</h3>
+      <ul class="ask">
+        <li><b>Availability:</b> "Do you have a room (or two / a 3-bed) free tonight for 3 adults?"</li>
+        <li><b>Last-mile road:</b> "Is the approach road clear today — any snow or ice? Can a sedan reach the door, or do we park and walk? How far?" <em>(Most important in December.)</em></li>
+        <li><b>Heating:</b> "Is there a room heater / blower? Is it included or charged extra?"</li>
+        <li><b>Hot water:</b> "Is hot water running / geyser, or bucket? What hours?"</li>
+        <li><b>Vegetarian meals:</b> "Can you cook pure-veg dinner and breakfast tonight? Is the kitchen running today?" <em>(Village homestays cook on order — give notice.)</em></li>
+        <li><b>Parking:</b> "Is there safe parking for our car overnight?"</li>
+        <li><b>Power backup:</b> "Inverter/generator if the power cuts?" (common in winter)</li>
+        <li><b>Room condition:</b> "Is it a ground-floor or climb? Any damp? Extra blankets available?"</li>
+        <li><b>Price &amp; payment:</b> "Total for the night including heater/meals? Cash or UPI? Any advance?"</li>
+        <li><b>Directions:</b> "Share a live location / landmark — and will there be someone to receive us after dark?"</li>
+      </ul>
+
+      <h3>Packing — December hills, 3 adults</h3>
+      <ul class="check">
+        <li>Heavy layers: thermals, fleece, a proper windproof jacket, cap, gloves, warm socks (nights go below freezing in Mukteshwar).</li>
+        <li>Slip-on shoes with grip (barefoot shrine zones + cold stone) and one pair with good tread for forest paths.</li>
+        <li>Power bank, car charger, and offline maps (patchy signal in villages).</li>
+        <li>Basic meds, any personal prescriptions, lip balm &amp; moisturiser (dry cold), paracetamol, ORS.</li>
+        <li>Cash in small notes (temples, village homestays, chai stops) + UPI.</li>
+        <li>A thermos/flask — hill chai on the go is a joy; also handy for hot water on long drives.</li>
+        <li>Small torch/headlamp for dark homestay approaches.</li>
+        <li>Light daypack for the ≤2 km walks; water bottles.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== WEATHER / DEC ADVICE ===================== -->
+  <div class="acc" id="weather">
+    <button onclick="tog(this)"><span>❄️ December Travel Advice — weather, fog, daylight, contingencies</span><span class="ico">+</span></button>
+    <div class="body">
+      <h3>What December feels like here</h3>
+      <table>
+        <tr><th>Place</th><th>Typical Dec day</th><th>Typical Dec night</th><th>Snow?</th></tr>
+        <tr><td>Kainchi Dham / Bhowali (~1,400 m)</td><td>~12–14 °C</td><td>~2–5 °C</td><td>Rare in mid-Dec</td></tr>
+        <tr><td>Mukteshwar / Satoli (~2,100–2,300 m)</td><td>~2–10 °C</td><td>Can dip below 0 °C, frost</td><td>Possible light snow, usually later Dec; not guaranteed on fixed dates</td></tr>
+      </table>
+      <p class="small">These are climatological norms. <b>Check a live 3-day forecast (IMD Mukteshwar + Nainital) 2–3 days before you leave</b>, and again the night before, since a single western-disturbance system can change everything.</p>
+
+      <h3>Fog & daylight</h3>
+      <ul>
+        <li><b>Morning fog</b> is common in the Haldwani/Kathgodam plains and on shaded hill stretches around dawn; it usually lifts by mid-morning. Build this into early starts — delay rather than crawl through poor visibility.</li>
+        <li><b>Short days:</b> ~9–10 hrs of daylight; sunset ~5:30 PM. <b>Avoid driving hill roads after dark</b> where you can — aim to be checked in by dusk. This is the main reason to keep activities to one or two per day.</li>
+      </ul>
+
+      <h3>Road conditions</h3>
+      <ul>
+        <li>Main roads (Kathgodam–Bhowali–Mukteshwar) are generally fine in December. <b>After any snowfall, shaded and higher sections can stay icy</b> for a day or two — the village last-miles are the first to get tricky.</li>
+        <li>An <b>experienced local driver is worth it</b> precisely for these conditions; don't self-drive icy gradients without hill experience.</li>
+        <li>Carry the property's number and your driver's number saved offline.</li>
+      </ul>
+
+      <h3>Vegetarian food</h3>
+      <ul>
+        <li>The whole belt is strongly veg-friendly; Kainchi/Bhowali and temple areas are effectively pure-veg. Simple veg thalis, aloo-paratha, Kumaoni dishes (bhatt ki churkani, aloo ke gutke, bhang-ki-chutney), good chai everywhere.</li>
+        <li><b>Homestay home-food is the best winter choice</b> — fresh, hot, and made to your spice preference. Give the kitchen a few hours' notice (part of the call checklist).</li>
+        <li>Carry a few snacks/dry fruit for drives; roadside options thin out between villages and close early in winter.</li>
+      </ul>
+
+      <h3>Contingency planning (keep it loose on purpose)</h3>
+      <ul>
+        <li><b>Fog/late train:</b> do Kainchi on arrival day only if you reach comfortably before ~11 AM; otherwise flip it to a dawn darshan next morning and spend Day 1 settling in + Golu Devta.</li>
+        <li><b>Snow toward Mukteshwar:</b> don't push up — stay a second night in the Kainchi/Bhimtal belt (Option A) and enjoy the lakes instead. Keep the 18 Dec return in reserve to absorb a weather day.</li>
+        <li><b>No room on first call:</b> have two properties shortlisted per zone; your driver is your back-up for finding a village room on the day.</li>
+        <li><b>Fatigue:</b> it's fine to drop an activity entirely. One temple + one view + warm food + rest is a complete day here.</li>
+        <li><b>Return flexibility:</b> decide 17 vs 18 Dec on the evening of the 16th, based on weather and how rested you feel. Hold a tentative train option for both if you can.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:26px">
+    <b>Bottom line.</b> Anchor on two things — leave Dehradun the night of the 14th, do Kainchi Dham early on the 15th — and keep everything else fluid. <b>Option B</b> (one night Kainchi belt, one night Mukteshwar forest) gives you the fullest version of what you asked for: the spiritual visit, the quiet forest night, the big Himalayan view, gentle walks only, and a lake morning on the way down. Retain one cab, lead every hotel call with heating / hot water / last-mile road, and let December's sky decide the rest.
+  </div>
+
+  <p class="small" style="text-align:center">Rates, timings and contacts gathered early December 2026 from public listings and operator pages — re-confirm by phone before you rely on any of them. Darshan timings and any traffic measures are set locally and can change on the day.</p>
+
+</div>
+
+<footer>
+  Kumaon Trip Plan · Dehradun → Kainchi Dham · Golu Devta · Mukteshwar · December 2026 · built flexible, not fixed.
+</footer>
+
+<script>
+  function tog(btn){btn.parentElement.classList.toggle('open');}
+  function openAll(){document.querySelectorAll('.acc').forEach(a=>a.classList.add('open'));}
+  function closeAll(){document.querySelectorAll('.acc').forEach(a=>a.classList.remove('open'));}
+  // open the first section by default
+  document.querySelector('.acc').classList.add('open');
+</script>
+</body>
+</html>
